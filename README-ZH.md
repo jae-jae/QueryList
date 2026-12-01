@@ -15,6 +15,14 @@
 
 使用优惠码 `JAEJAE` 可享 85 折优惠。[免费试用 Proxy-Seller →](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T)
 
+---
+
+<a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships"><img src="byteful-banner.png" alt="Byteful — 合规住宅、移动、ISP 与数据中心代理" width="100%"></a>
+
+[Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships) 提供合规的住宅、移动、ISP 和数据中心代理，以及网页抓取和 AI 自动化工具。
+
+使用优惠码 `JAEJAE`：住宅代理享 9 折优惠。[立即获取代理 →](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships)
+
 ## 特性
 - 拥有与jQuery完全相同的CSS3 DOM选择器
 - 拥有与jQuery完全相同的DOM操作API
