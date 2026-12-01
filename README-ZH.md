@@ -9,19 +9,19 @@
 
 ## 赞助商
 
-<a href="https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T"><img src="proxy-seller-banner.png" alt="Proxy-Seller — 可靠的代理基础设施：住宅、移动、ISP 与数据中心代理" width="100%"></a>
-
-[Proxy-Seller](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T) 为各种工作场景提供可靠的代理基础设施：住宅、移动 (4G/5G/LTE)、ISP 和数据中心 IPv4/IPv6 代理，全部支持 HTTP(S) 和 SOCKS5。可用 220+ 地区的 4700 万+住宅 IP，精准定位到国家、城市或 ISP，99.7% 可用性并有 7×24 小时技术支持。
-
-使用优惠码 `JAEJAE` 可享 85 折优惠。[免费试用 Proxy-Seller →](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T)
-
----
-
 <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships"><img src="byteful-banner.png" alt="Byteful — 合规住宅、移动、ISP 与数据中心代理" width="100%"></a>
 
 [Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships) 提供合规的住宅、移动、ISP 和数据中心代理，以及网页抓取和 AI 自动化工具。
 
 使用优惠码 `JAEJAE`：住宅代理享 9 折优惠。[立即获取代理 →](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships)
+
+---
+
+<a href="https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T"><img src="proxy-seller-banner.png" alt="Proxy-Seller — 可靠的代理基础设施：住宅、移动、ISP 与数据中心代理" width="100%"></a>
+
+[Proxy-Seller](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T) 为各种工作场景提供可靠的代理基础设施：住宅、移动 (4G/5G/LTE)、ISP 和数据中心 IPv4/IPv6 代理，全部支持 HTTP(S) 和 SOCKS5。可用 220+ 地区的 4700 万+住宅 IP，精准定位到国家、城市或 ISP，99.7% 可用性并有 7×24 小时技术支持。
+
+使用优惠码 `JAEJAE` 可享 85 折优惠。[免费试用 Proxy-Seller →](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T)
 
 ## 特性
 - 拥有与jQuery完全相同的CSS3 DOM选择器

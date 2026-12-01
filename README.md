@@ -14,19 +14,19 @@
 
 ## Sponsors
 
-<a href="https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T"><img src="proxy-seller-banner.png" alt="Proxy-Seller — Reliable Proxy Infrastructure: Residential, Mobile, ISP & Datacenter Proxies" width="100%"></a>
-
-[Proxy-Seller](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T) gives you reliable proxy infrastructure for any workflow: private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies, all with HTTP(S) and SOCKS5 support. Tap into 47M+ residential IPs across 220+ locations, target exactly the country, city, or ISP you need, and count on 99.7% uptime backed by 24/7 support.
-
-Get 15% off with promo code `JAEJAE`. [Try Proxy-Seller →](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T)
-
----
-
 <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships"><img src="byteful-banner.png" alt="Byteful — Ethical Residential, Mobile, ISP & Datacenter Proxies" width="100%"></a>
 
 [Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships) supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools.
 
 Use code `JAEJAE`: 10% off residential proxies. [Get your proxies now →](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=jaejae_github_sponsorships)
+
+---
+
+<a href="https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T"><img src="proxy-seller-banner.png" alt="Proxy-Seller — Reliable Proxy Infrastructure: Residential, Mobile, ISP & Datacenter Proxies" width="100%"></a>
+
+[Proxy-Seller](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T) gives you reliable proxy infrastructure for any workflow: private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies, all with HTTP(S) and SOCKS5 support. Tap into 47M+ residential IPs across 220+ locations, target exactly the country, city, or ISP you need, and count on 99.7% uptime backed by 24/7 support.
+
+Get 15% off with promo code `JAEJAE`. [Try Proxy-Seller →](https://proxy-seller.com/?partner=6YJUEQ0GWYHE0T)
 
 ## Features
 - Have the same CSS3 DOM selector as jQuery
